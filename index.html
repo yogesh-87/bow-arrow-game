@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bow &amp; Arrow Adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="960" height="540"></canvas>
+
+  <div class="overlay" id="menu">
+    <div class="panel">
+      <h1>Bow &amp; Arrow Adventure</h1>
+      <h2>Pop the balloons. Dodge the bombs. Beat the clock.</h2>
+      <ul>
+        <li>Press near the archer, drag back to pull the bow, release to shoot.</li>
+        <li>Pull further for more power. Wind pushes your arrows.</li>
+        <li>Red balloon 10, bird 20, golden balloon 30 and +2 seconds.</li>
+        <li>Bombs cost you 5 seconds and 20 points.</li>
+        <li>Hit in a row to build a score multiplier (up to x5).</li>
+        <li>P or Esc pauses the game.</li>
+      </ul>
+      <button id="startBtn">Start hunting</button>
+      <p class="best" id="bestMenu"></p>
+    </div>
+  </div>
+
+  <div class="overlay hide" id="over">
+    <div class="panel">
+      <h1 id="overTitle">Time's up!</h1>
+      <div class="stats">
+        <span>Score</span><b id="oScore">0</b>
+        <span>Accuracy</span><b id="oAcc">0%</b>
+        <span>Best streak</span><b id="oStreak">0</b>
+        <span>Level reached</span><b id="oLevel">1</b>
+      </div>
+      <button id="againBtn">Shoot again</button>
+      <p class="best" id="bestOver"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
